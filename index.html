@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Sistema de Vendas</title>
+</head>
+<body>
+    <main class="caixa-principal">
+        <h2>📊 Gerenciador de Vendas MUITO foda</h2>
+        
+        <section class="area-cadastro">
+            <input type="text" id="nomeVendedor" placeholder="Digite o nome do vendedor">
+            <input type="number" id="valorVenda" placeholder="Valor (Ex: 150.00)">
+            <button class="btn-sucesso" onclick="novaVenda()">Salvar Venda</button>
+        </section>
+
+        <section class="area-acoes">
+            <button class="btn-alerta" onclick="excluirUltimo()">Desfazer Último</button>
+            <button class="btn-perigo" onclick="limparRegistros()">Apagar Tudo</button>
+        </section>
+
+        <section class="area-tabela">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Cód.</th>
+                        <th>Vendedor</th>
+                        <th>Valor Bruto</th>
+                        <th>Desconto (10%)</th>
+                        <th>Valor Líquido</th>
+                        <th>Data/Hora</th>
+                        <th>Opções</th>
+                    </tr>
+                </thead>
+                <tbody id="dadosTabela">
+                    </tbody>
+            </table>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
